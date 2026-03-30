@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brian Etole | Visual Storyteller - Telling Africa's Stories</title>
+    <meta name="description" content="Nairobi-based Visual Storyteller, Filmmaker, Photographer and Creative Entrepreneur. Telling Africa's stories, one frame at a time.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor">
+        <div class="cursor-core"></div>
+        <div class="cursor-glow"></div>
+    </div>
+
+    <!-- 3D Background Canvas -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <div class="be-monogram">
+                    <span class="be-b">B</span>
+                    <span class="be-e">E</span>
+                    <div class="monogram-ring"></div>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="/about"><span class="link-text">About</span><span class="link-underline"></span></a></li>
+                <li><a href="/services"><span class="link-text">Services</span><span class="link-underline"></span></a></li>
+                <li><a href="/portfolio"><span class="link-text">Portfolio</span><span class="link-underline"></span></a></li>
+                <li><a href="/blog"><span class="link-text">Blog</span><span class="link-underline"></span></a></li>
+                <li><a href="/contact"><span class="link-text">Contact</span><span class="link-underline"></span></a></li>
+                <li><a href="/creativ-etole" class="creativ-etole-btn">Creativ Etole</a></li>
+                <li><a href="/admin/login" class="login-btn">Login</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="nav-pattern-border"></div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <div class="mobile-menu-content">
+            <button class="mobile-menu-close" aria-label="Close menu">&times;</button>
+            <ul class="mobile-nav-links">
+                <li><a href="/about">About</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/portfolio">Portfolio</a></li>
+                <li><a href="/blog">Blog</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="/creativ-etole">Creativ Etole</a></li>
+                <li><a href="/admin/login">Login</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Scene 1: The Opening (Hero) -->
+        <section class="scene hero-scene" id="scene-1">
+            <div class="hero-content">
+                <div class="hero-heading">
+                    <span class="word word-1">Telling</span>
+                    <span class="word word-2">Africa's</span>
+                    <span class="word word-3">Stories</span>
+                </div>
+                <div class="hero-subheading">
+                    <span class="letter l-1">O</span><span class="letter l-2">n</span><span class="letter l-3">e</span>
+                    <span class="letter l-4">&nbsp;</span>
+                    <span class="letter l-5">F</span><span class="letter l-6">r</span><span class="letter l-7">a</span><span class="letter l-8">m</span><span class="letter l-9">e</span>
+                    <span class="letter l-10">&nbsp;</span>
+                    <span class="letter l-11">a</span><span class="letter l-12">t</span>
+                    <span class="letter l-13">&nbsp;</span>
+                    <span class="letter l-14">a</span>
+                    <span class="letter l-15">&nbsp;</span>
+                    <span class="letter l-16">T</span><span class="letter l-17">i</span><span class="letter l-18">m</span><span class="letter l-19">e</span>
+                </div>
+                <div class="hero-cta">
+                    <a href="/portfolio" class="btn btn-primary">View My Work</a>
+                    <a href="/contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- Scene 2: Into the Story (Bio) -->
+        <section class="scene bio-scene" id="scene-2">
+            <div class="bio-container">
+                <div class="bio-image-wrapper">
+                    <div class="bio-image-frame">
+                        <img src="/images/brian-profile.jpg" alt="Brian Etole" class="bio-image" data-parallax>
+                    </div>
+                    <div class="pattern-border"></div>
+                </div>
+                <div class="bio-content">
+                    <h2 class="bio-title section-title">The Storyteller</h2>
+                    <p class="bio-text" id="bio-text">Based in Nairobi, I am a visual storyteller, filmmaker, photographer, and creative entrepreneur dedicated to capturing and sharing authentic African narratives.</p>
+                    <div class="bio-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="150">0</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-label">Clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="10">0</span>
+                            <span class="stat-label">Years</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="25">0</span>
+                            <span class="stat-label">Awards</span>
+                        </div>
+                    </div>
+                    <a href="/about" class="btn btn-outline">Read My Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 3: Services -->
+        <section class="scene services-scene" id="scene-3">
+            <div class="section-header">
+                <h2 class="section-title">What I Do</h2>
+                <p class="section-subtitle">Crafting visual stories across multiple disciplines</p>
+            </div>
+            <div class="services-grid" id="services-grid">
+                <!-- Services loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Scene 4: Portfolio (Horizontal Scroll) -->
+        <section class="scene portfolio-scene" id="scene-4">
+            <div class="section-header">
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-subtitle">A selection of my recent projects</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="documentary">Documentary</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="music-videos">Music Videos</button>
+                <button class="filter-btn" data-filter="photography">Photography</button>
+            </div>
+            <div class="portfolio-horizontal-wrapper">
+                <div class="portfolio-horizontal-scroll" id="portfolio-scroll">
+                    <!-- Portfolio items loaded dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 5: Testimonials -->
+        <section class="scene testimonials-scene" id="scene-5">
+            <div class="section-header">
+                <h2 class="section-title">Kind Words</h2>
+                <p class="section-subtitle">What clients say about working together</p>
+            </div>
+            <div class="testimonials-container" id="testimonials-container">
+                <!-- Testimonials loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Scene 6: African Tribal Talks Teaser -->
+        <section class="scene att-scene" id="scene-6">
+            <div class="att-content">
+                <h2 class="att-title">African Tribal Talks</h2>
+                <p class="att-tagline">Amplifying Indigenous Voices</p>
+                <a href="/creativ-etole/african-tribal-talks" class="btn btn-primary">Explore</a>
+            </div>
+        </section>
+
+        <!-- Scene 7: Newsletter Strip -->
+        <section class="scene newsletter-scene" id="scene-7">
+            <div class="newsletter-content">
+                <h3>Join the Journey</h3>
+                <p>Subscribe for behind-the-scenes stories, project updates, and African creative inspiration.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <input type="text" placeholder="Your name (optional)">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Scene 8: Blog Posts -->
+        <section class="scene blog-scene" id="scene-8">
+            <div class="section-header">
+                <h2 class="section-title">Latest Thoughts</h2>
+                <p class="section-subtitle">Stories from behind the lens</p>
+                <a href="/blog" class="view-all-link">View All Posts →</a>
+            </div>
+            <div class="blog-grid" id="blog-grid">
+                <!-- Blog posts loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Scene 9: Creativ Etole Teaser -->
+        <section class="scene creativ-teaser-scene" id="scene-9">
+            <div class="creativ-teaser-content">
+                <h2 class="creativ-title">Creativ Etole</h2>
+                <p class="creativ-tagline">Building an African Creative Universe</p>
+                <p class="creativ-description">An initiative to empower African creatives, showcase our stories, and amplify indigenous voices across the continent and beyond.</p>
+                <a href="/creativ-etole" class="btn btn-magnetic">Enter the Universe</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-pattern-border"></div>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="be-monogram">
+                    <span class="be-b">B</span>
+                    <span class="be-e">E</span>
+                </div>
+                <p class="footer-tagline">Telling Africa's Stories,<br>One Frame at a Time</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/services">Services</a></li>
+                        <li><a href="/portfolio">Portfolio</a></li>
+                        <li><a href="/blog">Blog</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="/creativ-etole">Creativ Etole</a></li>
+                        <li><a href="/admin/login">Admin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow</h4>
+                    <div class="social-icons" id="social-icons">
+                        <!-- Social icons loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Stay Connected</h4>
+                <form class="footer-newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">→</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Brian Etole. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Quote Request Modal -->
+    <div class="modal-overlay" id="quote-modal">
+        <div class="modal-content quote-modal">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h3>Request a Quote</h3>
+                <p>Tell me about your project</p>
+            </div>
+            <div class="modal-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="step-indicators">
+                    <span class="step-indicator active">1</span>
+                    <span class="step-indicator">2</span>
+                    <span class="step-indicator">3</span>
+                </div>
+            </div>
+            <form id="quote-form" class="quote-form">
+                <!-- Step 1: Who are you -->
+                <div class="form-step active" data-step="1">
+                    <h4>Who are you?</h4>
+                    <div class="form-group">
+                        <label for="full-name">Full Name *</label>
+                        <input type="text" id="full-name" name="full_name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="organization">Organization</label>
+                        <input type="text" id="organization" name="organization">
+                    </div>
+                    <button type="button" class="btn btn-primary next-step">Next →</button>
+                </div>
+
+                <!-- Step 2: Your Project -->
+                <div class="form-step" data-step="2">
+                    <h4>Your Project</h4>
+                    <div class="form-group">
+                        <label for="service-needed">Service Needed *</label>
+                        <select id="service-needed" name="service_needed" required>
+                            <option value="">Select a service</option>
+                            <option value="Documentary Film">Documentary Film</option>
+                            <option value="Corporate Film">Corporate Film</option>
+                            <option value="Cultural Story Film">Cultural Story Film</option>
+                            <option value="NGO and Impact Film">NGO and Impact Film</option>
+                            <option value="Event Coverage">Event Coverage</option>
+                            <option value="Music Video">Music Video</option>
+                            <option value="Commercial and Ad">Commercial and Ad</option>
+                            <option value="Photography Session">Photography Session</option>
+                            <option value="Photo Editing">Photo Editing</option>
+                            <option value="Video Editing">Video Editing</option>
+                            <option value="Post Production">Post Production</option>
+                            <option value="Creative Consulting">Creative Consulting</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="project-type">Project Type</label>
+                        <select id="project-type" name="project_type">
+                            <option value="">Select type</option>
+                            <option value="Personal">Personal</option>
+                            <option value="Corporate">Corporate</option>
+                            <option value="NGO and Non-profit">NGO and Non-profit</option>
+                            <option value="Government">Government</option>
+                            <option value="Creative and Arts">Creative and Arts</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget-range">Budget Range</label>
+                        <select id="budget-range" name="budget_range">
+                            <option value="">Select budget</option>
+                            <option value="Below KES 50,000">Below KES 50,000</option>
+                            <option value="KES 50,000 to 150,000">KES 50,000 to 150,000</option>
+                            <option value="KES 150,000 to 500,000">KES 150,000 to 500,000</option>
+                            <option value="KES 500,000 to 1 Million">KES 500,000 to 1 Million</option>
+                            <option value="Above KES 1 Million">Above KES 1 Million</option>
+                            <option value="Prefer not to say">Prefer not to say</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="project-timeline">Timeline</label>
+                            <select id="project-timeline" name="project_timeline">
+                                <option value="">Select timeline</option>
+                                <option value="As soon as possible">As soon as possible</option>
+                                <option value="Within 1 month">Within 1 month</option>
+                                <option value="1 to 3 months">1 to 3 months</option>
+                                <option value="3 to 6 months">3 to 6 months</option>
+                                <option value="Flexible">Flexible</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <select id="location" name="location">
+                                <option value="">Select location</option>
+                                <option value="Nairobi">Nairobi</option>
+                                <option value="Other Kenya County">Other Kenya County</option>
+                                <option value="East Africa">East Africa</option>
+                                <option value="International">International</option>
+                                <option value="To be determined">To be determined</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-nav">
+                        <button type="button" class="btn btn-outline prev-step">← Back</button>
+                        <button type="button" class="btn btn-primary next-step">Next →</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: More Details -->
+                <div class="form-step" data-step="3">
+                    <h4>More Details</h4>
+                    <div class="form-group">
+                        <label for="project-description">Project Description *</label>
+                        <textarea id="project-description" name="project_description" rows="5" required placeholder="Tell me about your vision..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="reference-links">Reference Links (optional)</label>
+                        <input type="url" id="reference-links" name="reference_links" placeholder="https://...">
+                    </div>
+                    <div class="form-group">
+                        <label for="how-found-us">How did you hear about me?</label>
+                        <select id="how-found-us" name="how_found_us">
+                            <option value="">Select option</option>
+                            <option value="Google Search">Google Search</option>
+                            <option value="Social Media">Social Media</option>
+                            <option value="Referral">Referral</option>
+                            <option value="Past Client">Past Client</option>
+                            <option value="Event or Conference">Event or Conference</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-nav">
+                        <button type="button" class="btn btn-outline prev-step">← Back</button>
+                        <button type="submit" class="btn btn-primary">Send My Brief ✈</button>
+                    </div>
+                </div>
+            </form>
+            <div class="form-success" id="form-success" style="display: none;">
+                <div class="success-icon">✓</div>
+                <h4>Thank You!</h4>
+                <p>Your project brief has been sent. I'll get back to you within 48 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="/js/cursor.js"></script>
+    <script src="/js/three-bg.js"></script>
+    <script src="/js/animations.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>
